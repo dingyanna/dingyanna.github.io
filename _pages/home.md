@@ -22,7 +22,7 @@ modified: 2021-09-28
   </div>
 </div> 
 ## About Me  
-I am an Applied AI/ML Senior Associate at [JPMorganChase](https://www.jpmorganchase.com) in New York. I received my PhD in Computer Science from [Rensselaer Polytechnic Institute](https://science.rpi.edu/computer-science) in December 2026, advised by Professor [Jianxi Gao](https://www.gaojianxi.com).
+I am an Applied AI/ML Senior Associate at [JPMorganChase](https://www.jpmorganchase.com). I received my PhD in Computer Science from [Rensselaer Polytechnic Institute](https://science.rpi.edu/computer-science) in December 2026, advised by Professor [Jianxi Gao](https://www.gaojianxi.com).
 I earned my B.S. in Computer Science and Mathematics from the [University of Toronto](https://www.utoronto.ca), where I had the privilege of being mentored by Professor [Ishtiaque Ahmed](https://www.ishtiaque.net). 
 
  
@@ -31,7 +31,7 @@ My research focuses on the modeling and inference of complex systems, spanning b
 ## Publications and pre-prints 
 
 * **Beyond Matching Verdicts: Auditing Safety When Smaller LLMs Replace Larger Ones**\\
-    <u>Yanna Ding</u>, Hamza Mohammed, Dheeraj Kumar M, Sai Chand Boyapati \\
+    <u>Yanna Ding</u>, Hamza Mohammed, Dheeraj Mohan Kumar, Sai Chand Boyapati \\
     *Accepted by the Security & Privacy Foundations for Large Language Models Workshop (SPF-LLM) at AAAI 2027*
 
 
